@@ -1,0 +1,6 @@
+import { CONTACT } from "@/constants";
+import { FaArrowUpRightFromSquare, FaEnvelope, FaPhone } from "react-icons/fa6";
+
+export default function Contact() {
+  return <footer id="contact" className="section-wrap pb-12"><div className="grid gap-10 md:grid-cols-[1fr_1fr] md:items-end"><div><p className="eyebrow">Have a project in mind?</p><h2 className="section-title mb-4">Let&apos;s make it<br />happen.</h2><p className="max-w-md leading-7 text-zinc-400">I&apos;m open to conversations about web development opportunities and thoughtful digital products.</p></div><div className="space-y-4 md:justify-self-end"><a href={`mailto:${CONTACT.email}`} className="flex items-center gap-3 text-zinc-200 transition hover:text-[#c5f467]"><FaEnvelope className="text-[#c5f467]" />{CONTACT.email}<FaArrowUpRightFromSquare className="ml-1 text-xs" /></a><a href={`tel:${CONTACT.phone.replaceAll(" ", "")}`} className="flex items-center gap-3 text-zinc-400 transition hover:text-white"><FaPhone className="text-[#c5f467]" />{CONTACT.phone}</a><p className="pl-7 text-sm text-zinc-500">{CONTACT.address}</p></div></div><div className="mt-16 flex flex-wrap justify-between gap-3 border-t border-white/10 pt-6 text-xs text-zinc-600"><span>© {new Date().getFullYear()} Anil Kumar Singh Kushwaha</span><span>Designed &amp; built with care</span></div></footer>;
+}
